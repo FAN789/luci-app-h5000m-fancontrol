@@ -27,6 +27,8 @@ jobs:
           sh tests/test-modem-pwm.sh
           busybox ash tests/test-module-temperature.sh
           busybox ash tests/test-modem-pwm.sh
+          sh tests/test-auto-pwm.sh
+          busybox ash tests/test-auto-pwm.sh
           sh tests/test-vendor-temperature.sh
           sh tests/test-thermal-policy-safety.sh
 
